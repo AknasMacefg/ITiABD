@@ -1,0 +1,3954 @@
+{
+  "generated_at": "2026-12-01T15:46:45.259378+00:00",
+  "language": "ru",
+  "population_selection_rule": "Latest P585 date among numeric P1082 claims whose rank is not deprecated; preferred rank breaks ties. Undated claims are retained in the audit but never presented as current population.",
+  "entities": [
+    {
+      "city_id": 101,
+      "city_name": "Moscow",
+      "region_name": "Moscow Region",
+      "wiki_title": "Москва",
+      "wikipedia_title": "Москва",
+      "wikipedia_url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+      "wikipedia_summary": "Москва́ (МФА: [mɐˈs̪kvä] ) — столица России, город федерального значения, административный центр Центрального федерального округа и центр Московской области, в состав которой не входит. Мегаполис; крупнейший по численности населения город России и её субъект — 13 274 285 человек (2025), что делает М",
+      "wikidata_qid": "Q649",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q649",
+      "wikidata_label_ru": "Москва",
+      "wikidata_description_ru": "столица и крупнейший город России, город федерального значения РФ",
+      "country_qid": "Q159",
+      "country_label_ru": "Россия",
+      "country_is_current": true,
+      "latitude": 55.75055555555556,
+      "longitude": 37.6175,
+      "population": 13274285,
+      "population_date": "2025-01-01",
+      "population_rank": "preferred",
+      "population_status": "selected_latest_dated_non_deprecated",
+      "population_claim_count": 95,
+      "population_assertions": [
+        {
+          "rank": "normal",
+          "value": 30000,
+          "unit": "1",
+          "dates": [
+            "1350"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 40000,
+          "unit": "1",
+          "dates": [
+            "1400"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 100000,
+          "unit": "1",
+          "dates": [
+            "1600"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 200000,
+          "unit": "1",
+          "dates": [
+            "1638"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 160000,
+          "unit": "1",
+          "dates": [
+            "1710"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 145000,
+          "unit": "1",
+          "dates": [
+            "1725"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 138400,
+          "unit": "1",
+          "dates": [
+            "1738"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 130000,
+          "unit": "1",
+          "dates": [
+            "1750"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 161000,
+          "unit": "1",
+          "dates": [
+            "1775"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 188700,
+          "unit": "1",
+          "dates": [
+            "1785"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 250000,
+          "unit": "1",
+          "dates": [
+            "1800"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 270200,
+          "unit": "1",
+          "dates": [
+            "1811"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 215000,
+          "unit": "1",
+          "dates": [
+            "1813"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 241500,
+          "unit": "1",
+          "dates": [
+            "1825"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 305600,
+          "unit": "1",
+          "dates": [
+            "1830"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 335800,
+          "unit": "1",
+          "dates": [
+            "1835"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 349100,
+          "unit": "1",
+          "dates": [
+            "1840"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 353300,
+          "unit": "1",
+          "dates": [
+            "1847"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 373800,
+          "unit": "1",
+          "dates": [
+            "1852"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 368800,
+          "unit": "1",
+          "dates": [
+            "1856"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 377800,
+          "unit": "1",
+          "dates": [
+            "1858"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 379300,
+          "unit": "1",
+          "dates": [
+            "1859"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 462500,
+          "unit": "1",
+          "dates": [
+            "1863"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 351600,
+          "unit": "1",
+          "dates": [
+            "1864"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 416400,
+          "unit": "1",
+          "dates": [
+            "1868"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 601969,
+          "unit": "1",
+          "dates": [
+            "1871"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 753500,
+          "unit": "1",
+          "dates": [
+            "1882"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 753459,
+          "unit": "1",
+          "dates": [
+            "1886"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 822400,
+          "unit": "1",
+          "dates": [
+            "1891"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1039000,
+          "unit": "1",
+          "dates": [
+            "1897"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1175000,
+          "unit": "1",
+          "dates": [
+            "1900"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1174700,
+          "unit": "1",
+          "dates": [
+            "1902"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1345700,
+          "unit": "1",
+          "dates": [
+            "1907"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1359200,
+          "unit": "1",
+          "dates": [
+            "1908"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1617157,
+          "unit": "1",
+          "dates": [
+            "1912"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1563100,
+          "unit": "1",
+          "dates": [
+            "1913"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1762700,
+          "unit": "1",
+          "dates": [
+            "1914"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1817000,
+          "unit": "1",
+          "dates": [
+            "1915"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1854400,
+          "unit": "1",
+          "dates": [
+            "1917"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1028200,
+          "unit": "1",
+          "dates": [
+            "1920"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1542900,
+          "unit": "1",
+          "dates": [
+            "1923"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 2080000,
+          "unit": "1",
+          "dates": [
+            "1926"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 2127200,
+          "unit": "1",
+          "dates": [
+            "1928"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 2781300,
+          "unit": "1",
+          "dates": [
+            "1931"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 3641500,
+          "unit": "1",
+          "dates": [
+            "1936"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4131633,
+          "unit": "1",
+          "dates": [
+            "1939"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4839000,
+          "unit": "1",
+          "dates": [
+            "1956"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 5045905,
+          "unit": "1",
+          "dates": [
+            "1959"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 6422000,
+          "unit": "1",
+          "dates": [
+            "1967"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 6941961,
+          "unit": "1",
+          "dates": [
+            "1970"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 7151000,
+          "unit": "1",
+          "dates": [
+            "1972"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 7255000,
+          "unit": "1",
+          "dates": [
+            "1973"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 7862000,
+          "unit": "1",
+          "dates": [
+            "1975"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 7658000,
+          "unit": "1",
+          "dates": [
+            "1976"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 7830509,
+          "unit": "1",
+          "dates": [
+            "1979"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 8111000,
+          "unit": "1",
+          "dates": [
+            "1982"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 8652000,
+          "unit": "1",
+          "dates": [
+            "1985"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 8527000,
+          "unit": "1",
+          "dates": [
+            "1986"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 8815000,
+          "unit": "1",
+          "dates": [
+            "1987"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 8769117,
+          "unit": "1",
+          "dates": [
+            "1989"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 8880124,
+          "unit": "1",
+          "dates": [
+            "1990"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 9017415,
+          "unit": "1",
+          "dates": [
+            "1991"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 9067808,
+          "unit": "1",
+          "dates": [
+            "1992"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 9066025,
+          "unit": "1",
+          "dates": [
+            "1993"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 9066612,
+          "unit": "1",
+          "dates": [
+            "1994"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 9085457,
+          "unit": "1",
+          "dates": [
+            "1995"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 9246727,
+          "unit": "1",
+          "dates": [
+            "1996"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 9411236,
+          "unit": "1",
+          "dates": [
+            "1997"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 9604297,
+          "unit": "1",
+          "dates": [
+            "1998"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 9783242,
+          "unit": "1",
+          "dates": [
+            "1999"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 9932932,
+          "unit": "1",
+          "dates": [
+            "2000"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 10114203,
+          "unit": "1",
+          "dates": [
+            "2001"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 10382754,
+          "unit": "1",
+          "dates": [
+            "2002"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 10386903,
+          "unit": "1",
+          "dates": [
+            "2003"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 10535681,
+          "unit": "1",
+          "dates": [
+            "2004"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 10726429,
+          "unit": "1",
+          "dates": [
+            "2005"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 10923762,
+          "unit": "1",
+          "dates": [
+            "2006"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 11091428,
+          "unit": "1",
+          "dates": [
+            "2007"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 11186851,
+          "unit": "1",
+          "dates": [
+            "2008"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 11281631,
+          "unit": "1",
+          "dates": [
+            "2009"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 11503501,
+          "unit": "1",
+          "dates": [
+            "2010"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 11776764,
+          "unit": "1",
+          "dates": [
+            "2011"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 11856578,
+          "unit": "1",
+          "dates": [
+            "2012"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 11979529,
+          "unit": "1",
+          "dates": [
+            "2013"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 12108257,
+          "unit": "1",
+          "dates": [
+            "2014"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 12197596,
+          "unit": "1",
+          "dates": [
+            "2015"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 12380664,
+          "unit": "1",
+          "dates": [
+            "2017"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 12500123,
+          "unit": "1",
+          "dates": [
+            "2018"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 12506468,
+          "unit": "1",
+          "dates": [
+            "2018-01-01"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 12615882,
+          "unit": "1",
+          "dates": [
+            "2019"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 12692466,
+          "unit": "1",
+          "dates": [
+            "2020"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 12455682,
+          "unit": "1",
+          "dates": [
+            "2021-01-01"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 13010112,
+          "unit": "1",
+          "dates": [
+            "2021-10-01"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 13149000,
+          "unit": "1",
+          "dates": [
+            "2024"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "preferred",
+          "value": 13274285,
+          "unit": "1",
+          "dates": [
+            "2025-01-01"
+          ],
+          "selected": true
+        }
+      ],
+      "country_claims": [
+        {
+          "qid": "Q11750528",
+          "rank": "normal",
+          "start_dates": [
+            "1213"
+          ],
+          "end_dates": [
+            "1263"
+          ]
+        },
+        {
+          "qid": "Q170770",
+          "rank": "normal",
+          "start_dates": [
+            "1283"
+          ],
+          "end_dates": [
+            "1547-01-15"
+          ]
+        },
+        {
+          "qid": "Q186096",
+          "rank": "normal",
+          "start_dates": [
+            "1547-01-16"
+          ],
+          "end_dates": [
+            "1721-10-21"
+          ]
+        },
+        {
+          "qid": "Q34266",
+          "rank": "normal",
+          "start_dates": [
+            "1721-10-22"
+          ],
+          "end_dates": [
+            "1917-09-01"
+          ]
+        },
+        {
+          "qid": "Q139319",
+          "rank": "normal",
+          "start_dates": [
+            "1917-09-01"
+          ],
+          "end_dates": [
+            "1917-11-08"
+          ]
+        },
+        {
+          "qid": "Q2305208",
+          "rank": "normal",
+          "start_dates": [
+            "1917-11-09"
+          ],
+          "end_dates": [
+            "1922-12-29"
+          ]
+        },
+        {
+          "qid": "Q15180",
+          "rank": "normal",
+          "start_dates": [
+            "1922-12-30"
+          ],
+          "end_dates": [
+            "1991-12-26"
+          ]
+        },
+        {
+          "qid": "Q159",
+          "rank": "preferred",
+          "start_dates": [
+            "1991-12-26"
+          ],
+          "end_dates": []
+        }
+      ],
+      "administrative_units": [],
+      "identity_checks": {
+        "linked_from_confirmed_wikipedia_page": true,
+        "qid_format_valid": true,
+        "russian_label_matches_article": true,
+        "description_identifies_city": true,
+        "current_country_is_russia": true,
+        "administrative_unit_context_present": false
+      },
+      "identity_verified": true,
+      "retrieved_at": "2026-12-01T15:46:16.306506+00:00",
+      "source_license_note": "Wikipedia summary is truncated to 300 characters; attribute the linked article and comply with its CC BY-SA license. Wikidata structured data is available under CC0.",
+      "status": "ok",
+      "error_reason": null,
+      "current_country_qids": [
+        "Q159"
+      ]
+    },
+    {
+      "city_id": 102,
+      "city_name": "Saint Petersburg",
+      "region_name": "Leningrad Region",
+      "wiki_title": "Санкт-Петербург",
+      "wikipedia_title": "Санкт-Петербург",
+      "wikipedia_url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3",
+      "wikipedia_summary": "Санкт-Петербу́рг (сокр. СПб; в 1914—1924 годах — Петрогра́д, в 1924—1991 годах — Ленингра́д; разг. Питер) — второй по численности населения город России. Город федерального значения. Административный центр Северо-Западного федерального округа. Основан 16 (27) мая 1703 года царём Петром I. В 1714—172",
+      "wikidata_qid": "Q656",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q656",
+      "wikidata_label_ru": "Санкт-Петербург",
+      "wikidata_description_ru": "город федерального значения Российской Федерации",
+      "country_qid": "Q159",
+      "country_label_ru": "Россия",
+      "country_is_current": true,
+      "latitude": 59.95,
+      "longitude": 30.316666666667,
+      "population": 5652922,
+      "population_date": "2025-01-01",
+      "population_rank": "preferred",
+      "population_status": "selected_latest_dated_non_deprecated",
+      "population_claim_count": 103,
+      "population_assertions": [
+        {
+          "rank": "normal",
+          "value": 149700,
+          "unit": "1",
+          "dates": [
+            "1764"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 150300,
+          "unit": "1",
+          "dates": [
+            "1765"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 174800,
+          "unit": "1",
+          "dates": [
+            "1780"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 217900,
+          "unit": "1",
+          "dates": [
+            "1789"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 220200,
+          "unit": "1",
+          "dates": [
+            "1800"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 335600,
+          "unit": "1",
+          "dates": [
+            "1811"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 363900,
+          "unit": "1",
+          "dates": [
+            "1817"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 424700,
+          "unit": "1",
+          "dates": [
+            "1825"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 442900,
+          "unit": "1",
+          "dates": [
+            "1833"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 468800,
+          "unit": "1",
+          "dates": [
+            "1837"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 470200,
+          "unit": "1",
+          "dates": [
+            "1840"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 487300,
+          "unit": "1",
+          "dates": [
+            "1850"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 532200,
+          "unit": "1",
+          "dates": [
+            "1852"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 539500,
+          "unit": "1",
+          "dates": [
+            "1863"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 668000,
+          "unit": "1",
+          "dates": [
+            "1870"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 928000,
+          "unit": "1",
+          "dates": [
+            "1882"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1033600,
+          "unit": "1",
+          "dates": [
+            "1891"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1418000,
+          "unit": "1",
+          "dates": [
+            "1900"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1439600,
+          "unit": "1",
+          "dates": [
+            "1901"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1281108,
+          "unit": "1",
+          "dates": [
+            "1903"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1905600,
+          "unit": "1",
+          "dates": [
+            "1910"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 2118500,
+          "unit": "1",
+          "dates": [
+            "1914"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 2314500,
+          "unit": "1",
+          "dates": [
+            "1915"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 2415700,
+          "unit": "1",
+          "dates": [
+            "1916"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 2300000,
+          "unit": "1",
+          "dates": [
+            "1917"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1469000,
+          "unit": "1",
+          "dates": [
+            "1918"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 900000,
+          "unit": "1",
+          "dates": [
+            "1919"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 740000,
+          "unit": "1",
+          "dates": [
+            "1920"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 830000,
+          "unit": "1",
+          "dates": [
+            "1921"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 960000,
+          "unit": "1",
+          "dates": [
+            "1922"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1093000,
+          "unit": "1",
+          "dates": [
+            "1923"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1221000,
+          "unit": "1",
+          "dates": [
+            "1924"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1379000,
+          "unit": "1",
+          "dates": [
+            "1925"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1590770,
+          "unit": "1",
+          "dates": [
+            "1926"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1688300,
+          "unit": "1",
+          "dates": [
+            "1928"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 2009500,
+          "unit": "1",
+          "dates": [
+            "1930"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 2715700,
+          "unit": "1",
+          "dates": [
+            "1935"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 3191304,
+          "unit": "1",
+          "dates": [
+            "1939"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 2920000,
+          "unit": "1",
+          "dates": [
+            "1940"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 2992000,
+          "unit": "1",
+          "dates": [
+            "1941"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 2432000,
+          "unit": "1",
+          "dates": [
+            "1942"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 622000,
+          "unit": "1",
+          "dates": [
+            "1943"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 546000,
+          "unit": "1",
+          "dates": [
+            "1944"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 927000,
+          "unit": "1",
+          "dates": [
+            "1945"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1541000,
+          "unit": "1",
+          "dates": [
+            "1946"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1920000,
+          "unit": "1",
+          "dates": [
+            "1947"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1998000,
+          "unit": "1",
+          "dates": [
+            "1948"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 2218000,
+          "unit": "1",
+          "dates": [
+            "1949"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 2258000,
+          "unit": "1",
+          "dates": [
+            "1950"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 2797000,
+          "unit": "1",
+          "dates": [
+            "1955"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 2814000,
+          "unit": "1",
+          "dates": [
+            "1956"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 3321196,
+          "unit": "1",
+          "dates": [
+            "1959"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 3432000,
+          "unit": "1",
+          "dates": [
+            "1960"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 3036000,
+          "unit": "1",
+          "dates": [
+            "1962"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 3777200,
+          "unit": "1",
+          "dates": [
+            "1965"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 3296000,
+          "unit": "1",
+          "dates": [
+            "1967"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 3949501,
+          "unit": "1",
+          "dates": [
+            "1970"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 3679000,
+          "unit": "1",
+          "dates": [
+            "1973"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4418000,
+          "unit": "1",
+          "dates": [
+            "1975"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 3915000,
+          "unit": "1",
+          "dates": [
+            "1976"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4588183,
+          "unit": "1",
+          "dates": [
+            "1979"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4635200,
+          "unit": "1",
+          "dates": [
+            "1980"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4669400,
+          "unit": "1",
+          "dates": [
+            "1981"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4711200,
+          "unit": "1",
+          "dates": [
+            "1982"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4762100,
+          "unit": "1",
+          "dates": [
+            "1983"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4806400,
+          "unit": "1",
+          "dates": [
+            "1984"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4844200,
+          "unit": "1",
+          "dates": [
+            "1985"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4882200,
+          "unit": "1",
+          "dates": [
+            "1986"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4931200,
+          "unit": "1",
+          "dates": [
+            "1987"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4986900,
+          "unit": "1",
+          "dates": [
+            "1988"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 5023506,
+          "unit": "1",
+          "dates": [
+            "1989"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 5002444,
+          "unit": "1",
+          "dates": [
+            "1990"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 5007469,
+          "unit": "1",
+          "dates": [
+            "1991"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4986405,
+          "unit": "1",
+          "dates": [
+            "1992"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4942891,
+          "unit": "1",
+          "dates": [
+            "1993"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4881563,
+          "unit": "1",
+          "dates": [
+            "1993"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4845407,
+          "unit": "1",
+          "dates": [
+            "1995"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4820213,
+          "unit": "1",
+          "dates": [
+            "1996"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4806641,
+          "unit": "1",
+          "dates": [
+            "1997"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4783982,
+          "unit": "1",
+          "dates": [
+            "1998"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4770897,
+          "unit": "1",
+          "dates": [
+            "1999"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4741923,
+          "unit": "1",
+          "dates": [
+            "2000"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4714844,
+          "unit": "1",
+          "dates": [
+            "2001"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4661219,
+          "unit": "1",
+          "dates": [
+            "2002"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4656474,
+          "unit": "1",
+          "dates": [
+            "2003"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4624083,
+          "unit": "1",
+          "dates": [
+            "2004"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4600000,
+          "unit": "1",
+          "dates": [
+            "2005"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4580620,
+          "unit": "1",
+          "dates": [
+            "2006"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4571184,
+          "unit": "1",
+          "dates": [
+            "2007"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4568047,
+          "unit": "1",
+          "dates": [
+            "2008"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4581854,
+          "unit": "1",
+          "dates": [
+            "2009"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4879566,
+          "unit": "1",
+          "dates": [
+            "2010"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4899344,
+          "unit": "1",
+          "dates": [
+            "2011"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 4953219,
+          "unit": "1",
+          "dates": [
+            "2012"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 5028000,
+          "unit": "1",
+          "dates": [
+            "2013"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 5131942,
+          "unit": "1",
+          "dates": [
+            "2014"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 5225690,
+          "unit": "1",
+          "dates": [
+            "2016-01-01"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 5281579,
+          "unit": "1",
+          "dates": [
+            "2017"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 5351935,
+          "unit": "1",
+          "dates": [
+            "2018-01-01"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 5398064,
+          "unit": "1",
+          "dates": [
+            "2020"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 5601911,
+          "unit": "1",
+          "dates": [
+            "2021"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 5597763,
+          "unit": "1",
+          "dates": [
+            "2024"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "preferred",
+          "value": 5652922,
+          "unit": "1",
+          "dates": [
+            "2025-01-01"
+          ],
+          "selected": true
+        }
+      ],
+      "country_claims": [
+        {
+          "qid": "Q159",
+          "rank": "preferred",
+          "start_dates": [
+            "1991-12-25"
+          ],
+          "end_dates": []
+        },
+        {
+          "qid": "Q15180",
+          "rank": "normal",
+          "start_dates": [
+            "1922-12-30"
+          ],
+          "end_dates": [
+            "1991-12-25"
+          ]
+        },
+        {
+          "qid": "Q2305208",
+          "rank": "normal",
+          "start_dates": [
+            "1917-11-07"
+          ],
+          "end_dates": [
+            "1922-12-30"
+          ]
+        },
+        {
+          "qid": "Q34266",
+          "rank": "normal",
+          "start_dates": [
+            "1721-10-22"
+          ],
+          "end_dates": [
+            "1917-11-07"
+          ]
+        },
+        {
+          "qid": "Q139319",
+          "rank": "normal",
+          "start_dates": [
+            "1917-09-01"
+          ],
+          "end_dates": [
+            "1917-11-08"
+          ]
+        },
+        {
+          "qid": "Q186096",
+          "rank": "normal",
+          "start_dates": [
+            "1703-05-27"
+          ],
+          "end_dates": [
+            "1721-10-22"
+          ]
+        }
+      ],
+      "administrative_units": [],
+      "identity_checks": {
+        "linked_from_confirmed_wikipedia_page": true,
+        "qid_format_valid": true,
+        "russian_label_matches_article": true,
+        "description_identifies_city": true,
+        "current_country_is_russia": true,
+        "administrative_unit_context_present": false
+      },
+      "identity_verified": true,
+      "retrieved_at": "2026-12-01T15:46:23.448403+00:00",
+      "source_license_note": "Wikipedia summary is truncated to 300 characters; attribute the linked article and comply with its CC BY-SA license. Wikidata structured data is available under CC0.",
+      "status": "ok",
+      "error_reason": null,
+      "current_country_qids": [
+        "Q159"
+      ]
+    },
+    {
+      "city_id": 103,
+      "city_name": "Kazan",
+      "region_name": "Tatarstan",
+      "wiki_title": "Казань",
+      "wikipedia_title": "Казань",
+      "wikipedia_url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%8C",
+      "wikipedia_summary": "Каза́нь (тат. Казан [qɑzan]) — город в России, столица Республики Татарстан, порт на левом берегу реки Волги при впадении в неё реки Казанки. Крупнейший по численности населения город в Приволжском федеральном округе и на реке Волге, пятый по численности населения город в стране. Один из крупнейших ",
+      "wikidata_qid": "Q900",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q900",
+      "wikidata_label_ru": "Казань",
+      "wikidata_description_ru": "город в России, столица Республики Татарстан",
+      "country_qid": "Q159",
+      "country_label_ru": "Россия",
+      "country_is_current": true,
+      "latitude": 55.790833333333,
+      "longitude": 49.114444444444,
+      "population": 1329825,
+      "population_date": "2025-01-01",
+      "population_rank": "preferred",
+      "population_status": "selected_latest_dated_non_deprecated",
+      "population_claim_count": 65,
+      "population_assertions": [
+        {
+          "rank": "normal",
+          "value": 7000,
+          "unit": "1",
+          "dates": [
+            "1557"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 40000,
+          "unit": "1",
+          "dates": [
+            "1800"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 53900,
+          "unit": "1",
+          "dates": [
+            "1811"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 41300,
+          "unit": "1",
+          "dates": [
+            "1840"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 56300,
+          "unit": "1",
+          "dates": [
+            "1856"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 61000,
+          "unit": "1",
+          "dates": [
+            "1858"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 63100,
+          "unit": "1",
+          "dates": [
+            "1863"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 130000,
+          "unit": "1",
+          "dates": [
+            "1897"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 161000,
+          "unit": "1",
+          "dates": [
+            "1907"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 194200,
+          "unit": "1",
+          "dates": [
+            "1914"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 206562,
+          "unit": "1",
+          "dates": [
+            "1917"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 146495,
+          "unit": "1",
+          "dates": [
+            "1920"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 157600,
+          "unit": "1",
+          "dates": [
+            "1923"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 179000,
+          "unit": "1",
+          "dates": [
+            "1926"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 200900,
+          "unit": "1",
+          "dates": [
+            "1934"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 398014,
+          "unit": "1",
+          "dates": [
+            "1939"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 565000,
+          "unit": "1",
+          "dates": [
+            "1956"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 646806,
+          "unit": "1",
+          "dates": [
+            "1959"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 711000,
+          "unit": "1",
+          "dates": [
+            "1962"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 742000,
+          "unit": "1",
+          "dates": [
+            "1964"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 804000,
+          "unit": "1",
+          "dates": [
+            "1966"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 821000,
+          "unit": "1",
+          "dates": [
+            "1967"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 868537,
+          "unit": "1",
+          "dates": [
+            "1970"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 919000,
+          "unit": "1",
+          "dates": [
+            "1973"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 959000,
+          "unit": "1",
+          "dates": [
+            "1975"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 959000,
+          "unit": "1",
+          "dates": [
+            "1976"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 992675,
+          "unit": "1",
+          "dates": [
+            "1979"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1023000,
+          "unit": "1",
+          "dates": [
+            "1982"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1051000,
+          "unit": "1",
+          "dates": [
+            "1985"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1060000,
+          "unit": "1",
+          "dates": [
+            "1986"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1068000,
+          "unit": "1",
+          "dates": [
+            "1987"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1094378,
+          "unit": "1",
+          "dates": [
+            "1989"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1094000,
+          "unit": "1",
+          "dates": [
+            "1990"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1105000,
+          "unit": "1",
+          "dates": [
+            "1991"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1104000,
+          "unit": "1",
+          "dates": [
+            "1992"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1098000,
+          "unit": "1",
+          "dates": [
+            "1993"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1092000,
+          "unit": "1",
+          "dates": [
+            "1994"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1076000,
+          "unit": "1",
+          "dates": [
+            "1995"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1076000,
+          "unit": "1",
+          "dates": [
+            "1996"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1085000,
+          "unit": "1",
+          "dates": [
+            "1997"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1078000,
+          "unit": "1",
+          "dates": [
+            "1998"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1100800,
+          "unit": "1",
+          "dates": [
+            "1999"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1101000,
+          "unit": "1",
+          "dates": [
+            "2000"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1090200,
+          "unit": "1",
+          "dates": [
+            "2001"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1105289,
+          "unit": "1",
+          "dates": [
+            "2002"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1105300,
+          "unit": "1",
+          "dates": [
+            "2003"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1105300,
+          "unit": "1",
+          "dates": [
+            "2004"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1110000,
+          "unit": "1",
+          "dates": [
+            "2005"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1112700,
+          "unit": "1",
+          "dates": [
+            "2006"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1116000,
+          "unit": "1",
+          "dates": [
+            "2007"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1120238,
+          "unit": "1",
+          "dates": [
+            "2008"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1130717,
+          "unit": "1",
+          "dates": [
+            "2009"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1143535,
+          "unit": "1",
+          "dates": [
+            "2010"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1145424,
+          "unit": "1",
+          "dates": [
+            "2011"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1161308,
+          "unit": "1",
+          "dates": [
+            "2012"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1176187,
+          "unit": "1",
+          "dates": [
+            "2013"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1190850,
+          "unit": "1",
+          "dates": [
+            "2014"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1205651,
+          "unit": "1",
+          "dates": [
+            "2015"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1216965,
+          "unit": "1",
+          "dates": [
+            "2016"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1231878,
+          "unit": "1",
+          "dates": [
+            "2017"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1243500,
+          "unit": "1",
+          "dates": [
+            "2018-01-01"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1251969,
+          "unit": "1",
+          "dates": [
+            "2019"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1257391,
+          "unit": "1",
+          "dates": [
+            "2020"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1259173,
+          "unit": "1",
+          "dates": [
+            "2022"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "preferred",
+          "value": 1329825,
+          "unit": "1",
+          "dates": [
+            "2025-01-01"
+          ],
+          "selected": true
+        }
+      ],
+      "country_claims": [
+        {
+          "qid": "Q159",
+          "rank": "preferred",
+          "start_dates": [
+            "1991"
+          ],
+          "end_dates": []
+        },
+        {
+          "qid": "Q15180",
+          "rank": "normal",
+          "start_dates": [
+            "1922-12-30"
+          ],
+          "end_dates": [
+            "1991"
+          ]
+        },
+        {
+          "qid": "Q34266",
+          "rank": "normal",
+          "start_dates": [
+            "1721-10-22"
+          ],
+          "end_dates": [
+            "1917-08-31"
+          ]
+        },
+        {
+          "qid": "Q186537",
+          "rank": "normal",
+          "start_dates": [
+            "1438"
+          ],
+          "end_dates": [
+            "1552"
+          ]
+        },
+        {
+          "qid": "Q2305208",
+          "rank": "normal",
+          "start_dates": [
+            "1917-11-07"
+          ],
+          "end_dates": [
+            "1922-12-29"
+          ]
+        },
+        {
+          "qid": "Q186096",
+          "rank": "normal",
+          "start_dates": [
+            "1552"
+          ],
+          "end_dates": []
+        },
+        {
+          "qid": "Q185488",
+          "rank": "normal",
+          "start_dates": [
+            "1004"
+          ],
+          "end_dates": [
+            "1300"
+          ]
+        },
+        {
+          "qid": "Q79965",
+          "rank": "normal",
+          "start_dates": [
+            "1300"
+          ],
+          "end_dates": [
+            "1438"
+          ]
+        }
+      ],
+      "administrative_units": [
+        {
+          "qid": "Q5481",
+          "rank": "preferred",
+          "label_ru": "Татарстан"
+        }
+      ],
+      "identity_checks": {
+        "linked_from_confirmed_wikipedia_page": true,
+        "qid_format_valid": true,
+        "russian_label_matches_article": true,
+        "description_identifies_city": true,
+        "current_country_is_russia": true,
+        "administrative_unit_context_present": true
+      },
+      "identity_verified": true,
+      "retrieved_at": "2026-12-01T15:46:29.582807+00:00",
+      "source_license_note": "Wikipedia summary is truncated to 300 characters; attribute the linked article and comply with its CC BY-SA license. Wikidata structured data is available under CC0.",
+      "status": "ok",
+      "error_reason": null,
+      "current_country_qids": [
+        "Q159",
+        "Q186096"
+      ]
+    },
+    {
+      "city_id": 104,
+      "city_name": "Yekaterinburg",
+      "region_name": "Sverdlovsk Region",
+      "wiki_title": "Екатеринбург",
+      "wikipedia_title": "Екатеринбург",
+      "wikipedia_url": "https://ru.wikipedia.org/wiki/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3",
+      "wikipedia_summary": "Екатеринбу́рг (с 14 октября 1924 года по 23 сентября 1991 года — Свердло́вск) — четвёртый по численности населения город-миллионер в России, административный центр Уральского федерального округа и Свердловской области. Образует городской округ муниципальное образование «город Екатеринбург». Один из ",
+      "wikidata_qid": "Q887",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q887",
+      "wikidata_label_ru": "Екатеринбург",
+      "wikidata_description_ru": "город в России, административный центр Уральского федерального округа и Свердловской области",
+      "country_qid": "Q159",
+      "country_label_ru": "Россия",
+      "country_is_current": true,
+      "latitude": 56.83555555555556,
+      "longitude": 60.61277777777778,
+      "population": 1468833,
+      "population_date": "2018",
+      "population_rank": "preferred",
+      "population_status": "selected_latest_dated_non_deprecated",
+      "population_claim_count": 20,
+      "population_assertions": [
+        {
+          "rank": "normal",
+          "value": 4000,
+          "unit": "1",
+          "dates": [
+            "1724"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 7969,
+          "unit": "1",
+          "dates": [
+            "1781"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 9276,
+          "unit": "1",
+          "dates": [
+            "1786"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 10023,
+          "unit": "1",
+          "dates": [
+            "1807"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 13026,
+          "unit": "1",
+          "dates": [
+            "1820"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 14973,
+          "unit": "1",
+          "dates": [
+            "1836"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 15471,
+          "unit": "1",
+          "dates": [
+            "1851"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 16900,
+          "unit": "1",
+          "dates": [
+            "1856"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 19832,
+          "unit": "1",
+          "dates": [
+            "1861"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 30274,
+          "unit": "1",
+          "dates": [
+            "1877"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 37399,
+          "unit": "1",
+          "dates": [
+            "1887"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 43239,
+          "unit": "1",
+          "dates": [
+            "1897"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 69210,
+          "unit": "1",
+          "dates": [
+            "1913"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 71590,
+          "unit": "1",
+          "dates": [
+            "1917"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 91400,
+          "unit": "1",
+          "dates": [
+            "1920"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 97400,
+          "unit": "1",
+          "dates": [
+            "1923"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 140000,
+          "unit": "1",
+          "dates": [
+            "1926"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1401729,
+          "unit": "1",
+          "dates": [
+            "2009"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1455904,
+          "unit": "1",
+          "dates": [
+            "2017"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "preferred",
+          "value": 1468833,
+          "unit": "1",
+          "dates": [
+            "2018"
+          ],
+          "selected": true
+        }
+      ],
+      "country_claims": [
+        {
+          "qid": "Q34266",
+          "rank": "normal",
+          "start_dates": [],
+          "end_dates": [
+            "1917-03-02"
+          ]
+        },
+        {
+          "qid": "Q139319",
+          "rank": "normal",
+          "start_dates": [
+            "1917-03-02"
+          ],
+          "end_dates": [
+            "1917-10-25"
+          ]
+        },
+        {
+          "qid": "Q2305208",
+          "rank": "normal",
+          "start_dates": [
+            "1917-10-25"
+          ],
+          "end_dates": [
+            "1922-12-30"
+          ]
+        },
+        {
+          "qid": "Q15180",
+          "rank": "normal",
+          "start_dates": [
+            "1922"
+          ],
+          "end_dates": [
+            "1991"
+          ]
+        },
+        {
+          "qid": "Q159",
+          "rank": "preferred",
+          "start_dates": [
+            "1991"
+          ],
+          "end_dates": []
+        }
+      ],
+      "administrative_units": [
+        {
+          "qid": "Q4307474",
+          "rank": "preferred",
+          "label_ru": "город Екатеринбург"
+        }
+      ],
+      "identity_checks": {
+        "linked_from_confirmed_wikipedia_page": true,
+        "qid_format_valid": true,
+        "russian_label_matches_article": true,
+        "description_identifies_city": true,
+        "current_country_is_russia": true,
+        "administrative_unit_context_present": true
+      },
+      "identity_verified": true,
+      "retrieved_at": "2026-12-01T15:46:33.673167+00:00",
+      "source_license_note": "Wikipedia summary is truncated to 300 characters; attribute the linked article and comply with its CC BY-SA license. Wikidata structured data is available under CC0.",
+      "status": "ok",
+      "error_reason": null,
+      "current_country_qids": [
+        "Q159"
+      ]
+    },
+    {
+      "city_id": 105,
+      "city_name": "Novosibirsk",
+      "region_name": "Novosibirsk Region",
+      "wiki_title": "Новосибирск",
+      "wikipedia_title": "Новосибирск",
+      "wikipedia_url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA",
+      "wikipedia_summary": "Новосиби́рск (МФА: nəvəsʲɪˈbʲirsk ; до 1926 года — Но́во-Никола́евск) — третий по численности населения город России, крупнейший город её азиатской части, административный центр Новосибирской области и Новосибирского района (в состав последнего не входит), центр Западно-Сибирского экономического рай",
+      "wikidata_qid": "Q883",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q883",
+      "wikidata_label_ru": "Новосибирск",
+      "wikidata_description_ru": "город в России, административный центр Сибирского федерального округа",
+      "country_qid": "Q159",
+      "country_label_ru": "Россия",
+      "country_is_current": true,
+      "latitude": 55.033333333333,
+      "longitude": 82.916666666667,
+      "population": 1637266,
+      "population_date": "2025-01-01",
+      "population_rank": "preferred",
+      "population_status": "selected_latest_dated_non_deprecated",
+      "population_claim_count": 17,
+      "population_assertions": [
+        {
+          "rank": "normal",
+          "value": 1397191,
+          "unit": "1",
+          "dates": [
+            "2009"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 14091307,
+          "unit": "1",
+          "dates": [
+            "2010"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1475136,
+          "unit": "1",
+          "dates": [
+            "2011"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1498921,
+          "unit": "1",
+          "dates": [
+            "2012"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1523801,
+          "unit": "1",
+          "dates": [
+            "2013"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1547910,
+          "unit": "1",
+          "dates": [
+            "2014"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1567087,
+          "unit": "1",
+          "dates": [
+            "2015"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1584138,
+          "unit": "1",
+          "dates": [
+            "2016"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1602915,
+          "unit": "1",
+          "dates": [
+            "2017"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1612833,
+          "unit": "1",
+          "dates": [
+            "2018"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1618039,
+          "unit": "1",
+          "dates": [
+            "2019"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1625631,
+          "unit": "1",
+          "dates": [
+            "2020"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1633595,
+          "unit": "1",
+          "dates": [
+            "2021"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1367700,
+          "unit": "1",
+          "dates": [
+            "1996"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1400000,
+          "unit": "1",
+          "dates": [
+            "1998"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1633851,
+          "unit": "1",
+          "dates": [
+            "2024-01-01"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "preferred",
+          "value": 1637266,
+          "unit": "1",
+          "dates": [
+            "2025-01-01"
+          ],
+          "selected": true
+        }
+      ],
+      "country_claims": [
+        {
+          "qid": "Q159",
+          "rank": "preferred",
+          "start_dates": [
+            "1991-12-25"
+          ],
+          "end_dates": []
+        },
+        {
+          "qid": "Q15180",
+          "rank": "normal",
+          "start_dates": [
+            "1922-12-30"
+          ],
+          "end_dates": [
+            "1991-12-24"
+          ]
+        },
+        {
+          "qid": "Q2305208",
+          "rank": "normal",
+          "start_dates": [
+            "1917-10-25"
+          ],
+          "end_dates": [
+            "1922-12-29"
+          ]
+        },
+        {
+          "qid": "Q139319",
+          "rank": "normal",
+          "start_dates": [
+            "1917-03-02"
+          ],
+          "end_dates": [
+            "1917-10-25"
+          ]
+        },
+        {
+          "qid": "Q34266",
+          "rank": "normal",
+          "start_dates": [],
+          "end_dates": [
+            "1917-03-01"
+          ]
+        }
+      ],
+      "administrative_units": [
+        {
+          "qid": "Q5851",
+          "rank": "preferred",
+          "label_ru": "Новосибирская область"
+        }
+      ],
+      "identity_checks": {
+        "linked_from_confirmed_wikipedia_page": true,
+        "qid_format_valid": true,
+        "russian_label_matches_article": true,
+        "description_identifies_city": true,
+        "current_country_is_russia": true,
+        "administrative_unit_context_present": true
+      },
+      "identity_verified": true,
+      "retrieved_at": "2026-12-01T15:46:39.071225+00:00",
+      "source_license_note": "Wikipedia summary is truncated to 300 characters; attribute the linked article and comply with its CC BY-SA license. Wikidata structured data is available under CC0.",
+      "status": "ok",
+      "error_reason": null,
+      "current_country_qids": [
+        "Q159"
+      ]
+    },
+    {
+      "city_id": 106,
+      "city_name": "Nizhny Novgorod",
+      "region_name": "Nizhny Novgorod Region",
+      "wiki_title": "Нижний Новгород",
+      "wikipedia_title": "Нижний Новгород",
+      "wikipedia_url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9_%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4",
+      "wikipedia_summary": "Ни́жний Но́вгород (в разговорной речи часто Нижний, c XIII по XVII век — Но́вгород Низо́вской земли́, с 7 октября 1932 года по 22 октября 1990 года — Го́рький) — город в центральной России, административный центр Приволжского федерального округа и Нижегородской области. Второй по численности населен",
+      "wikidata_qid": "Q891",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q891",
+      "wikidata_label_ru": "Нижний Новгород",
+      "wikidata_description_ru": "город в России, административный центр Приволжского федерального округа и Нижегородской области",
+      "country_qid": "Q159",
+      "country_label_ru": "Россия",
+      "country_is_current": true,
+      "latitude": 56.326944444444,
+      "longitude": 44.0075,
+      "population": 1198245,
+      "population_date": "2025-01-01",
+      "population_rank": "preferred",
+      "population_status": "selected_latest_dated_non_deprecated",
+      "population_claim_count": 61,
+      "population_assertions": [
+        {
+          "rank": "normal",
+          "value": 14400,
+          "unit": "1",
+          "dates": [
+            "1811"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 31900,
+          "unit": "1",
+          "dates": [
+            "1812"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 35800,
+          "unit": "1",
+          "dates": [
+            "1856"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 41500,
+          "unit": "1",
+          "dates": [
+            "1863"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 90000,
+          "unit": "1",
+          "dates": [
+            "1897"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 111400,
+          "unit": "1",
+          "dates": [
+            "1913"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 111600,
+          "unit": "1",
+          "dates": [
+            "1914"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 135400,
+          "unit": "1",
+          "dates": [
+            "1923"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 222000,
+          "unit": "1",
+          "dates": [
+            "1926"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 350300,
+          "unit": "1",
+          "dates": [
+            "1931"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 643689,
+          "unit": "1",
+          "dates": [
+            "1939"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 876000,
+          "unit": "1",
+          "dates": [
+            "1956"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 941962,
+          "unit": "1",
+          "dates": [
+            "1959"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1120000,
+          "unit": "1",
+          "dates": [
+            "1967"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1170133,
+          "unit": "1",
+          "dates": [
+            "1970"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1238000,
+          "unit": "1",
+          "dates": [
+            "1973"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1305000,
+          "unit": "1",
+          "dates": [
+            "1975"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1305000,
+          "unit": "1",
+          "dates": [
+            "1976"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1344474,
+          "unit": "1",
+          "dates": [
+            "1979"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1373000,
+          "unit": "1",
+          "dates": [
+            "1982"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1405000,
+          "unit": "1",
+          "dates": [
+            "1985"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1401000,
+          "unit": "1",
+          "dates": [
+            "1986"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1425000,
+          "unit": "1",
+          "dates": [
+            "1987"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1438133,
+          "unit": "1",
+          "dates": [
+            "1989"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1404000,
+          "unit": "1",
+          "dates": [
+            "1990"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1441000,
+          "unit": "1",
+          "dates": [
+            "1992"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1433000,
+          "unit": "1",
+          "dates": [
+            "1993"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1425000,
+          "unit": "1",
+          "dates": [
+            "1994"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1379000,
+          "unit": "1",
+          "dates": [
+            "1995"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1372000,
+          "unit": "1",
+          "dates": [
+            "1996"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1371000,
+          "unit": "1",
+          "dates": [
+            "1997"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1364000,
+          "unit": "1",
+          "dates": [
+            "1998"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1364900,
+          "unit": "1",
+          "dates": [
+            "1999"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1343300,
+          "unit": "1",
+          "dates": [
+            "2001"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1311252,
+          "unit": "1",
+          "dates": [
+            "2002"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1309000,
+          "unit": "1",
+          "dates": [
+            "2003"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1296800,
+          "unit": "1",
+          "dates": [
+            "2004"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1289500,
+          "unit": "1",
+          "dates": [
+            "2005"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1283600,
+          "unit": "1",
+          "dates": [
+            "2006"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1278300,
+          "unit": "1",
+          "dates": [
+            "2007"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1274700,
+          "unit": "1",
+          "dates": [
+            "2008"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1272527,
+          "unit": "1",
+          "dates": [
+            "2009"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1250619,
+          "unit": "1",
+          "dates": [
+            "2010"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1250600,
+          "unit": "1",
+          "dates": [
+            "2011"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1254592,
+          "unit": "1",
+          "dates": [
+            "2012-01-01"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1259921,
+          "unit": "1",
+          "dates": [
+            "2013-01-01"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1263873,
+          "unit": "1",
+          "dates": [
+            "2014-01-01"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1266871,
+          "unit": "1",
+          "dates": [
+            "2016-01-01"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1267760,
+          "unit": "1",
+          "dates": [
+            "2015-01-01"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1357000,
+          "unit": "1",
+          "dates": [
+            "2000"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1445000,
+          "unit": "1",
+          "dates": [
+            "1991"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1025000,
+          "unit": "1",
+          "dates": [
+            "1962"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 941000,
+          "unit": "1",
+          "dates": [
+            "1959"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1264075,
+          "unit": "1",
+          "dates": [
+            "2017-01-01"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1259013,
+          "unit": "1",
+          "dates": [
+            "2018-01-01"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1252236,
+          "unit": "1",
+          "dates": [
+            "2020-01-01"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1244254,
+          "unit": "1",
+          "dates": [
+            "2021-01-01"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1226076,
+          "unit": "1",
+          "dates": [
+            "2021-10-01"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1213477,
+          "unit": "1",
+          "dates": [
+            "2023-01-01"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "normal",
+          "value": 1204985,
+          "unit": "1",
+          "dates": [
+            "2024-01-01"
+          ],
+          "selected": false
+        },
+        {
+          "rank": "preferred",
+          "value": 1198245,
+          "unit": "1",
+          "dates": [
+            "2025-01-01"
+          ],
+          "selected": true
+        }
+      ],
+      "country_claims": [
+        {
+          "qid": "Q159",
+          "rank": "preferred",
+          "start_dates": [
+            "1991-12-26"
+          ],
+          "end_dates": []
+        },
+        {
+          "qid": "Q15180",
+          "rank": "normal",
+          "start_dates": [
+            "1922-12-30"
+          ],
+          "end_dates": [
+            "1991-12-25"
+          ]
+        },
+        {
+          "qid": "Q2305208",
+          "rank": "normal",
+          "start_dates": [
+            "1917-10-25"
+          ],
+          "end_dates": [
+            "1922-12-29"
+          ]
+        },
+        {
+          "qid": "Q139319",
+          "rank": "normal",
+          "start_dates": [
+            "1917-03-02"
+          ],
+          "end_dates": [
+            "1917-10-24"
+          ]
+        },
+        {
+          "qid": "Q34266",
+          "rank": "normal",
+          "start_dates": [
+            "1721-10-22"
+          ],
+          "end_dates": [
+            "1917-03-01"
+          ]
+        },
+        {
+          "qid": "Q186096",
+          "rank": "normal",
+          "start_dates": [
+            "1547-01-16"
+          ],
+          "end_dates": [
+            "1721-10-21"
+          ]
+        },
+        {
+          "qid": "Q170770",
+          "rank": "normal",
+          "start_dates": [
+            "1392"
+          ],
+          "end_dates": [
+            "1547-01-15"
+          ]
+        },
+        {
+          "qid": "Q4318679",
+          "rank": "normal",
+          "start_dates": [
+            "1341"
+          ],
+          "end_dates": [
+            "1392"
+          ]
+        },
+        {
+          "qid": "Q4145111",
+          "rank": "normal",
+          "start_dates": [],
+          "end_dates": []
+        },
+        {
+          "qid": "Q83546",
+          "rank": "normal",
+          "start_dates": [
+            "1221"
+          ],
+          "end_dates": [
+            "1341"
+          ]
+        },
+        {
+          "qid": "Q4445623",
+          "rank": "normal",
+          "start_dates": [
+            "1341"
+          ],
+          "end_dates": [
+            "1418"
+          ]
+        }
+      ],
+      "administrative_units": [
+        {
+          "qid": "Q23898959",
+          "rank": "preferred",
+          "label_ru": "Город Нижний Новгород"
+        }
+      ],
+      "identity_checks": {
+        "linked_from_confirmed_wikipedia_page": true,
+        "qid_format_valid": true,
+        "russian_label_matches_article": true,
+        "description_identifies_city": true,
+        "current_country_is_russia": true,
+        "administrative_unit_context_present": true
+      },
+      "identity_verified": true,
+      "retrieved_at": "2026-12-01T15:46:44.258319+00:00",
+      "source_license_note": "Wikipedia summary is truncated to 300 characters; attribute the linked article and comply with its CC BY-SA license. Wikidata structured data is available under CC0.",
+      "status": "ok",
+      "error_reason": null,
+      "current_country_qids": [
+        "Q159",
+        "Q4145111"
+      ]
+    }
+  ]
+}

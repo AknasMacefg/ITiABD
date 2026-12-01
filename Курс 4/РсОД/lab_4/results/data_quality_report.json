@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-12-01T18:43:54.373268+00:00",
+  "source_data_mart": "data_mart_web.csv",
+  "source_enriched_cities": "data\\processed\\cities_enriched.csv",
+  "join": {
+    "type": "LEFT JOIN",
+    "keys": [
+      "normalized city_name",
+      "normalized region_name"
+    ],
+    "validation": "many_to_one",
+    "source_rows": 10,
+    "result_rows": 10,
+    "organizations_retained": 10,
+    "organization_ids_preserved": true,
+    "unique_city_id_count": 6,
+    "city_id_unique": true
+  },
+  "quality": {
+    "cities_with_confirmed_qid": 6,
+    "enriched_cities": 6,
+    "organizations_with_confirmed_geographic_metadata": 10,
+    "enriched_record_share": 1.0,
+    "missing_value_counts": {
+      "wikidata_qid": 0,
+      "wikipedia_url": 0,
+      "latitude": 0,
+      "longitude": 0,
+      "population": 0,
+      "population_date": 0
+    },
+    "missing_metadata_cells_total": 0,
+    "ambiguous_city_names_resolved_by_region": 0,
+    "ambiguous_city_names_in_enriched_data": 0,
+    "unresolved_ambiguous_mappings": 0,
+    "region_mismatches": 0,
+    "cities_not_in_enriched_data": 0,
+    "mapping_status_counts": {
+      "matched": 6
+    },
+    "extraction_timestamp_min": "2026-12-01T15:46:16.306506+00:00",
+    "extraction_timestamp_max": "2026-12-01T15:46:44.258319+00:00"
+  },
+  "interpretation_note": "The charts describe organization counts and metadata availability; they do not imply a causal relationship."
+}

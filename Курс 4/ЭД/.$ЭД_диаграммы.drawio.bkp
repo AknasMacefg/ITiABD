@@ -1,0 +1,58 @@
+<mxfile host="Electron">
+  <diagram name="Архитектура ИС" id="haS-ZCJMdFaeCO2Dtgo_">
+    <mxGraphModel dx="1755" dy="1219" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="g43CG8R6zF6rmCHHyErZ-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;dashed=1;dashPattern=8 4;fillColor=none;strokeColor=#666666;fontSize=16;fontStyle=1;verticalAlign=top;spacingTop=12;" value="Среда развёртывания: Docker Compose" vertex="1">
+          <mxGeometry height="750" width="1060" x="290" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="g43CG8R6zF6rmCHHyErZ-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;fontStyle=1;verticalAlign=top;spacingTop=12;" value="Клиентский уровень" vertex="1">
+          <mxGeometry height="260" width="230" x="30" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="g43CG8R6zF6rmCHHyErZ-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=16;fontStyle=1;verticalAlign=top;spacingTop=12;" value="Серверный уровень" vertex="1">
+          <mxGeometry height="550" width="570" x="320" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="g43CG8R6zF6rmCHHyErZ-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=16;fontStyle=1;verticalAlign=top;spacingTop=12;" value="Уровень хранения данных" vertex="1">
+          <mxGeometry height="550" width="380" x="930" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="g43CG8R6zF6rmCHHyErZ-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=14;spacing=10;" value="&lt;&lt;device&gt;&gt;&lt;br&gt;&lt;b&gt;Веб-браузер пользователя&lt;/b&gt;&lt;br&gt;HTML • CSS • JavaScript&lt;br&gt;Каталог и функции системы" vertex="1">
+          <mxGeometry height="130" width="180" x="55" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="g43CG8R6zF6rmCHHyErZ-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#ffffff;strokeColor=#82b366;fontSize=14;spacing=10;" value="&lt;&lt;component&gt;&gt;&lt;br&gt;&lt;b&gt;Веб-приложение / API&lt;/b&gt;&lt;br&gt;FastAPI&lt;br&gt;REST API (JSON)&lt;br&gt;Раздача веб-интерфейса" vertex="1">
+          <mxGeometry height="135" width="230" x="365" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="g43CG8R6zF6rmCHHyErZ-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#ffffff;strokeColor=#82b366;fontSize=14;spacing=10;" value="&lt;&lt;component&gt;&gt;&lt;br&gt;&lt;b&gt;Серверная логика&lt;/b&gt;&lt;br&gt;Обработка запросов&lt;br&gt;Бизнес-операции&lt;br&gt;Аутентификация и разграничение доступа" vertex="1">
+          <mxGeometry height="135" width="220" x="630" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="g43CG8R6zF6rmCHHyErZ-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=12;spacing=8;" value="Docker Compose запускает и связывает контейнеры; API ожидает готовности PostgreSQL." vertex="1">
+          <mxGeometry height="65" width="485" x="365" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="g43CG8R6zF6rmCHHyErZ-9" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#ffffff;strokeColor=#d6b656;fontSize=13;spacing=8;" value="&lt;&lt;database&gt;&gt;&lt;br&gt;&lt;b&gt;PostgreSQL&lt;/b&gt;&lt;br&gt;Пользователи и роли&lt;br&gt;Наборы данных и заявки&lt;br&gt;Журнал аудита и настройки" vertex="1">
+          <mxGeometry height="175" width="280" x="980" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="g43CG8R6zF6rmCHHyErZ-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#ffffff;strokeColor=#d6b656;fontSize=13;spacing=8;" value="&lt;&lt;component&gt;&gt;&lt;br&gt;&lt;b&gt;Redis&lt;/b&gt;&lt;br&gt;Сервис проверки доступности&lt;br&gt;(health check)" vertex="1">
+          <mxGeometry height="95" width="280" x="980" y="405" as="geometry" />
+        </mxCell>
+        <mxCell id="g43CG8R6zF6rmCHHyErZ-11" parent="1" style="shape=folder;tabWidth=40;tabHeight=14;tabPosition=left;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=13;spacing=8;" value="&lt;&lt;artifact&gt;&gt;&lt;br&gt;&lt;b&gt;Файловое хранилище&lt;/b&gt;&lt;br&gt;Загруженные данные: app/uploads&lt;br&gt;Резервные копии: backups&lt;br&gt;Источник данных: data_source (только чтение)" vertex="1">
+          <mxGeometry height="105" width="280" x="980" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="g43CG8R6zF6rmCHHyErZ-12" edge="1" parent="1" source="g43CG8R6zF6rmCHHyErZ-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#4f81bd;fontSize=12;labelBackgroundColor=#ffffff;" target="g43CG8R6zF6rmCHHyErZ-6" value="HTTP(S) / JSON">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g43CG8R6zF6rmCHHyErZ-13" edge="1" parent="1" source="g43CG8R6zF6rmCHHyErZ-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#82b366;fontSize=12;labelBackgroundColor=#ffffff;" target="g43CG8R6zF6rmCHHyErZ-7" value="вызов операций">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g43CG8R6zF6rmCHHyErZ-14" edge="1" parent="1" source="g43CG8R6zF6rmCHHyErZ-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#d6b656;fontSize=12;labelBackgroundColor=#ffffff;" target="g43CG8R6zF6rmCHHyErZ-9" value="SQL / ORM">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g43CG8R6zF6rmCHHyErZ-15" edge="1" parent="1" source="g43CG8R6zF6rmCHHyErZ-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#d6b656;fontSize=12;labelBackgroundColor=#ffffff;" target="g43CG8R6zF6rmCHHyErZ-10" value="проверка доступности">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g43CG8R6zF6rmCHHyErZ-16" edge="1" parent="1" source="g43CG8R6zF6rmCHHyErZ-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#d6b656;fontSize=12;labelBackgroundColor=#ffffff;" target="g43CG8R6zF6rmCHHyErZ-11" value="чтение / запись файлов">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

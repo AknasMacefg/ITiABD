@@ -1,0 +1,95 @@
+{
+  "generated_at": "2026-12-01T18:46:25.056619+00:00",
+  "retry_policy": {
+    "maximum_attempts": 3,
+    "retry_statuses": [
+      429,
+      500,
+      503
+    ],
+    "timeout_retries": "enabled for local /slow demonstration",
+    "fallback_backoff": "capped exponential",
+    "forbidden_status_policy": "No retries, client disguise, proxy rotation, or IP changes."
+  },
+  "proxy_comparison": {
+    "purpose": "Demonstrate routing through the permitted local training proxy.",
+    "not_authorized_for_access_control_bypass": true
+  },
+  "experiments": [
+    {
+      "name": "retry_after_429",
+      "path": "/limited",
+      "status_code": 200,
+      "result": {
+        "status": "ok"
+      },
+      "attempts": 2,
+      "via_proxy": false,
+      "proxy_header": null
+    },
+    {
+      "name": "bounded_503_backoff",
+      "path": "/unavailable",
+      "status_code": 503,
+      "result": {
+        "status": "temporarily_unavailable"
+      },
+      "attempts": 3,
+      "via_proxy": false,
+      "proxy_header": null
+    },
+    {
+      "name": "forbidden_no_retry",
+      "path": "/forbidden",
+      "status_code": 403,
+      "result": {
+        "status": "forbidden"
+      },
+      "attempts": 1,
+      "via_proxy": false,
+      "proxy_header": null
+    },
+    {
+      "name": "missing_no_retry",
+      "path": "/missing",
+      "status_code": 404,
+      "result": {
+        "status": "missing"
+      },
+      "attempts": 1,
+      "via_proxy": false,
+      "proxy_header": null
+    },
+    {
+      "name": "bounded_timeout",
+      "path": "/slow",
+      "status_code": null,
+      "result": "timeout",
+      "error": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=8766): Read timed out. (read timeout=0.25)",
+      "attempts": 3,
+      "via_proxy": false
+    },
+    {
+      "name": "direct_ok",
+      "path": "/ok",
+      "status_code": 200,
+      "result": {
+        "status": "ok"
+      },
+      "attempts": 1,
+      "via_proxy": false,
+      "proxy_header": null
+    },
+    {
+      "name": "proxied_ok",
+      "path": "/ok",
+      "status_code": 200,
+      "result": {
+        "status": "ok"
+      },
+      "attempts": 1,
+      "via_proxy": true,
+      "proxy_header": "passed"
+    }
+  ]
+}
