@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T18:43:54.373268+00:00",
+  "generated_at": "2026-12-03T13:09:26.972792+00:00",
   "source_data_mart": "data_mart_web.csv",
   "source_enriched_cities": "data\\processed\\cities_enriched.csv",
   "join": {
