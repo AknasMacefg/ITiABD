@@ -1,6 +1,6 @@
 <mxfile host="Electron">
   <diagram name="Страница-1" id="e1maGvWkROYpsUHmT3e8">
-    <mxGraphModel dx="2039" dy="2018" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2823" dy="2555" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -149,6 +149,309 @@
         </mxCell>
         <mxCell id="NtIC9OnUyHoY-B2YZkoe-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="P2 Определение поездки и парковки" vertex="1">
           <mxGeometry height="60" width="200" x="180" y="-20" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-196" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=16;fontColor=#000000;" value="Современный рынок труда в условиях турбулентности" vertex="1">
+          <mxGeometry height="90" width="280" x="2100" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-197" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=14;fontColor=#000000;" value="Структурный дефицит кадров" vertex="1">
+          <mxGeometry height="60" width="180" x="1780" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-198" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=13;fontColor=#000000;" value="Низкая безработица и прогнозы" vertex="1">
+          <mxGeometry height="60" width="160" x="1540" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-199" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=13;fontColor=#000000;" value="Квалификационный характер" vertex="1">
+          <mxGeometry height="60" width="160" x="1540" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-200" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=14;fontColor=#000000;" value="Инерционность и текучесть" vertex="1">
+          <mxGeometry height="60" width="180" x="1780" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-201" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=13;fontColor=#000000;" value="Отставание образования и краткосрочные курсы" vertex="1">
+          <mxGeometry height="60" width="160" x="1540" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-202" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=13;fontColor=#000000;" value="Высокая мобильность" vertex="1">
+          <mxGeometry height="60" width="160" x="1540" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-203" parent="1" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=12;fontColor=#000000;" value="Безработица на исторически низком уровне (около 2,2% по Росстату)" vertex="1">
+          <mxGeometry height="40" width="200" x="1310" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-204" parent="1" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=12;fontColor=#000000;" value="Прогноз Минтруда: дефицит до 3,1 млн человек к 2030 году" vertex="1">
+          <mxGeometry height="40" width="200" x="1310" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-205" parent="1" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=12;fontColor=#000000;" value="93% работодателей отмечают нехватку компетенций (hh.ru)" vertex="1">
+          <mxGeometry height="40" width="200" x="1320" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-206" parent="1" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=12;fontColor=#000000;" value="Подготовка специалиста занимает от нескольких месяцев до лет" vertex="1">
+          <mxGeometry height="40" width="200" x="1310" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-207" parent="1" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=12;fontColor=#000000;" value="Приток новичков после краткосрочных курсов" vertex="1">
+          <mxGeometry height="30" width="200" x="1310" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-208" parent="1" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=12;fontColor=#000000;" value="Каждая 2-я компания: рост текучести (hh.ru)" vertex="1">
+          <mxGeometry height="40" width="200" x="1310" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-210" parent="1" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=12;fontColor=#000000;" value="Затраты на дообучение и адаптацию нанятых сотрудников" vertex="1">
+          <mxGeometry height="40" width="200" x="1310" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-211" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=14;fontColor=#000000;" value="Кадровые и зарплатные &quot;пузыри&quot;" vertex="1">
+          <mxGeometry height="60" width="180" x="2500" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-212" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=13;fontColor=#000000;" value="Фаза перегрева" vertex="1">
+          <mxGeometry height="60" width="160" x="2740" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-213" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=13;fontColor=#000000;" value="Схлопывание пузырей" vertex="1">
+          <mxGeometry height="60" width="160" x="2740" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-214" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=14;fontColor=#000000;" value="Структурный дисбаланс" vertex="1">
+          <mxGeometry height="60" width="180" x="2500" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-215" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=13;fontColor=#000000;" value="Сложность прогнозирования" vertex="1">
+          <mxGeometry height="60" width="160" x="2740" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-216" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=13;fontColor=#000000;" value="Цикличность и потери" vertex="1">
+          <mxGeometry height="60" width="160" x="2740" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-217" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=12;fontColor=#000000;" value="Ажиотажный спрос, найм &quot;про запас&quot;" vertex="1">
+          <mxGeometry height="30" width="200" x="2920" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-218" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=12;fontColor=#000000;" value="Зарплатная гонка" vertex="1">
+          <mxGeometry height="30" width="200" x="2920" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-219" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=12;fontColor=#000000;" value="Отрыв стоимости труда от реальной производительности" vertex="1">
+          <mxGeometry height="40" width="200" x="2920" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-220" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=12;fontColor=#000000;" value="Спрос резко сокращается, оптимизация штата" vertex="1">
+          <mxGeometry height="40" width="200" x="2920" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-223" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=12;fontColor=#000000;" value="Нелинейная динамика спроса" vertex="1">
+          <mxGeometry height="30" width="200" x="2920" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-224" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=12;fontColor=#000000;" value="Временной лаг начала обучения и выхода на производительность" vertex="1">
+          <mxGeometry height="40" width="200" x="2920" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-225" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=12;fontColor=#000000;" value="Простые линейные модели прогнозирования не работают" vertex="1">
+          <mxGeometry height="40" width="200" x="2920" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-226" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=12;fontColor=#000000;" value="Периоды острого голода сменяются избытком специалистов" vertex="1">
+          <mxGeometry height="40" width="200" x="2920" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-227" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=12;fontColor=#000000;" value="Обесценивание затрат на подготовку кадров" vertex="1">
+          <mxGeometry height="30" width="200" x="2920" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-228" edge="1" parent="1" source="ADYw0h91FqPQe2xxI-rY-196" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=2.5;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="ADYw0h91FqPQe2xxI-rY-197">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-229" edge="1" parent="1" source="ADYw0h91FqPQe2xxI-rY-196" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=2.5;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="ADYw0h91FqPQe2xxI-rY-200">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-230" edge="1" parent="1" source="ADYw0h91FqPQe2xxI-rY-196" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=2.5;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ADYw0h91FqPQe2xxI-rY-211">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-231" edge="1" parent="1" source="ADYw0h91FqPQe2xxI-rY-196" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=2.5;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ADYw0h91FqPQe2xxI-rY-214">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-232" edge="1" parent="1" source="ADYw0h91FqPQe2xxI-rY-197" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="ADYw0h91FqPQe2xxI-rY-198">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-233" edge="1" parent="1" source="ADYw0h91FqPQe2xxI-rY-197" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="ADYw0h91FqPQe2xxI-rY-199">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-234" edge="1" parent="1" source="ADYw0h91FqPQe2xxI-rY-200" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="ADYw0h91FqPQe2xxI-rY-201">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-235" edge="1" parent="1" source="ADYw0h91FqPQe2xxI-rY-200" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="ADYw0h91FqPQe2xxI-rY-202">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-236" edge="1" parent="1" source="ADYw0h91FqPQe2xxI-rY-211" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ADYw0h91FqPQe2xxI-rY-212">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-237" edge="1" parent="1" source="ADYw0h91FqPQe2xxI-rY-211" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ADYw0h91FqPQe2xxI-rY-213">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-238" edge="1" parent="1" source="ADYw0h91FqPQe2xxI-rY-214" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ADYw0h91FqPQe2xxI-rY-215">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-239" edge="1" parent="1" source="ADYw0h91FqPQe2xxI-rY-214" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ADYw0h91FqPQe2xxI-rY-216">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-240" edge="1" parent="1" source="ADYw0h91FqPQe2xxI-rY-198" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="ADYw0h91FqPQe2xxI-rY-203">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-241" edge="1" parent="1" source="ADYw0h91FqPQe2xxI-rY-198" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="ADYw0h91FqPQe2xxI-rY-204">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-242" edge="1" parent="1" source="ADYw0h91FqPQe2xxI-rY-199" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="ADYw0h91FqPQe2xxI-rY-205">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-243" edge="1" parent="1" source="ADYw0h91FqPQe2xxI-rY-201" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="ADYw0h91FqPQe2xxI-rY-206">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-244" edge="1" parent="1" source="ADYw0h91FqPQe2xxI-rY-201" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="ADYw0h91FqPQe2xxI-rY-207">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-245" edge="1" parent="1" source="ADYw0h91FqPQe2xxI-rY-202" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1;exitX=0;exitY=0.15;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="ADYw0h91FqPQe2xxI-rY-208">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-247" edge="1" parent="1" source="ADYw0h91FqPQe2xxI-rY-202" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1;exitX=0;exitY=0.85;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="ADYw0h91FqPQe2xxI-rY-210">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-248" edge="1" parent="1" source="ADYw0h91FqPQe2xxI-rY-212" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.15;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ADYw0h91FqPQe2xxI-rY-217">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-249" edge="1" parent="1" source="ADYw0h91FqPQe2xxI-rY-212" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ADYw0h91FqPQe2xxI-rY-218">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-250" edge="1" parent="1" source="ADYw0h91FqPQe2xxI-rY-212" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.85;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ADYw0h91FqPQe2xxI-rY-219">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-251" edge="1" parent="1" source="ADYw0h91FqPQe2xxI-rY-213" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ADYw0h91FqPQe2xxI-rY-220">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-254" edge="1" parent="1" source="ADYw0h91FqPQe2xxI-rY-215" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.15;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ADYw0h91FqPQe2xxI-rY-223">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-255" edge="1" parent="1" source="ADYw0h91FqPQe2xxI-rY-215" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ADYw0h91FqPQe2xxI-rY-224">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-256" edge="1" parent="1" source="ADYw0h91FqPQe2xxI-rY-215" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.85;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ADYw0h91FqPQe2xxI-rY-225">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-257" edge="1" parent="1" source="ADYw0h91FqPQe2xxI-rY-216" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ADYw0h91FqPQe2xxI-rY-226">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-258" edge="1" parent="1" source="ADYw0h91FqPQe2xxI-rY-216" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.7;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ADYw0h91FqPQe2xxI-rY-227">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-307" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=default;fontColor=#000000;fontSize=14;verticalAlign=top;align=center;spacingTop=10;" value="Окружающая среда: Национальный рынок труда в условиях трансформации" vertex="1">
+          <mxGeometry height="380" width="1020" x="3380" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-308" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;" value="Система взаимодействия процессов найма, обучения и рыночной динамики" vertex="1">
+          <mxGeometry height="270" width="440" x="3680" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-309" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#000000;exitX=0;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.2;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="3450" y="400" as="sourcePoint" />
+            <mxPoint x="3680" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-310" parent="1" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=14;fontColor=#000000;" value="Спрос бизнеса на рабочую силу" vertex="1">
+          <mxGeometry height="30" width="210" x="3450" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-311" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="3450" y="460" as="sourcePoint" />
+            <mxPoint x="3680" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-312" parent="1" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=14;fontColor=#000000;" value="Технологические изменения" vertex="1">
+          <mxGeometry height="30" width="210" x="3450" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-313" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="3450" y="520" as="sourcePoint" />
+            <mxPoint x="3680" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-314" parent="1" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=14;fontColor=#000000;" value="Демографические и человеческие ресурсы" vertex="1">
+          <mxGeometry height="30" width="230" x="3430" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-315" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="3450" y="580" as="sourcePoint" />
+            <mxPoint x="3680" y="580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-316" parent="1" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=14;fontColor=#000000;" value="Государственное и нормативное регулирование" vertex="1">
+          <mxGeometry height="30" width="250" x="3410" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-317" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#000000;exitX=1;exitY=0.2;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="4120" y="400" as="sourcePoint" />
+            <mxPoint x="4350" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-318" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=14;fontColor=#000000;" value="Обеспечение кадрового баланса" vertex="1">
+          <mxGeometry height="30" width="210" x="4140" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-319" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="4120" y="460" as="sourcePoint" />
+            <mxPoint x="4350" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-320" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=14;fontColor=#000000;" value="Минимизация рыночных искажений" vertex="1">
+          <mxGeometry height="30" width="230" x="4140" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-321" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="4120" y="520" as="sourcePoint" />
+            <mxPoint x="4350" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-322" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=14;fontColor=#000000;" value="Предсказуемость кадровых потоков" vertex="1">
+          <mxGeometry height="30" width="230" x="4140" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-366" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=22;fontColor=#000000;" value="Система взаимодействия процессов найма, обучения и рыночной динамики" vertex="1">
+          <mxGeometry height="40" width="800" x="4820" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-367" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontSize=18;fontColor=#000000;align=center;verticalAlign=top;spacingTop=10;" value="Процессная подсистема" vertex="1">
+          <mxGeometry height="360" width="500" x="4620" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-368" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontSize=14;fontColor=#000000;" value="Поиск и отбор&#xa;персонала" vertex="1">
+          <mxGeometry height="110" width="160" x="4670" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-369" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontSize=14;fontColor=#000000;" value="Адаптация и&#xa;дообучение" vertex="1">
+          <mxGeometry height="110" width="160" x="4910" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-370" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontSize=14;fontColor=#000000;" value="Оценка&#xa;квалификации" vertex="1">
+          <mxGeometry height="110" width="160" x="4670" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-371" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontSize=14;fontColor=#000000;" value="Профессиональное&#xa;обучение" vertex="1">
+          <mxGeometry height="110" width="160" x="4910" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-372" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontSize=18;fontColor=#000000;align=center;verticalAlign=top;spacingTop=10;" value="Рыночная подсистема" vertex="1">
+          <mxGeometry height="360" width="500" x="5270" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-373" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontSize=14;fontColor=#000000;" value="Спрос на&#xa;рабочую силу" vertex="1">
+          <mxGeometry height="110" width="160" x="5320" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-374" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontSize=14;fontColor=#000000;" value="Предложение&#xa;рабочей силы" vertex="1">
+          <mxGeometry height="110" width="160" x="5560" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-375" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontSize=14;fontColor=#000000;" value="Зарплатная&#xa;динамика" vertex="1">
+          <mxGeometry height="110" width="160" x="5320" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-376" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontSize=14;fontColor=#000000;" value="Циклы перегрева&#xa;и спада (&quot;пузыри&quot;)" vertex="1">
+          <mxGeometry height="110" width="160" x="5560" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-377" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontSize=18;fontColor=#000000;align=center;verticalAlign=top;spacingTop=10;" value="Институционально-образовательная подсистема" vertex="1">
+          <mxGeometry height="360" width="500" x="4620" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-378" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontSize=14;fontColor=#000000;" value="Система ВУЗов&#xa;и СПО" vertex="1">
+          <mxGeometry height="110" width="160" x="4670" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-379" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontSize=14;fontColor=#000000;" value="Курсы&#xa;краткосрочного&#xa;обучения" vertex="1">
+          <mxGeometry height="110" width="160" x="4910" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-380" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontSize=14;fontColor=#000000;" value="Государственные&#xa;регуляторы" vertex="1">
+          <mxGeometry height="110" width="160" x="4670" y="745" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-381" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontSize=14;fontColor=#000000;" value="Корпоративные&#xa;учебные центры" vertex="1">
+          <mxGeometry height="110" width="160" x="4910" y="745" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-382" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontSize=18;fontColor=#000000;align=center;verticalAlign=top;spacingTop=10;" value="Результативная подсистема" vertex="1">
+          <mxGeometry height="360" width="500" x="5270" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-383" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontSize=14;fontColor=#000000;" value="Кадровый&#xa;баланс" vertex="1">
+          <mxGeometry height="110" width="160" x="5320" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-384" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontSize=14;fontColor=#000000;" value="Минимизация&#xa;рыночных искажений" vertex="1">
+          <mxGeometry height="110" width="160" x="5560" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-385" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontSize=14;fontColor=#000000;" value="Предсказуемость&#xa;кадровых потоков" vertex="1">
+          <mxGeometry height="110" width="160" x="5320" y="745" as="geometry" />
+        </mxCell>
+        <mxCell id="ADYw0h91FqPQe2xxI-rY-386" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontSize=14;fontColor=#000000;" value="Снижение затрат&#xa;на переобучение" vertex="1">
+          <mxGeometry height="110" width="160" x="5560" y="745" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
