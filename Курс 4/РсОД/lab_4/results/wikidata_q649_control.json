@@ -1,0 +1,45 @@
+{
+  "retrieved_at": "2026-12-01T16:23:32.068349+00:00",
+  "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q649&props=labels%7Cdescriptions&languages=ru&format=json&maxlag=5",
+  "http_status": 200,
+  "response_headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Tue, 01 Dec 2026 16:23:32 GMT",
+    "X-Request-Id": "a598025a-86c2-458d-bde9-4cdd6a4ccf43"
+  },
+  "wikidata_api": {
+    "qid": "Q649",
+    "label_ru": "Москва",
+    "description_ru": "столица и крупнейший город России, город федерального значения РФ"
+  },
+  "pywikibot": {
+    "qid": "Q649",
+    "label_ru": "Москва",
+    "description_ru": "столица и крупнейший город России, город федерального значения РФ"
+  },
+  "comparison": {
+    "label_matches": true,
+    "description_matches": true
+  },
+  "json": {
+    "entities": {
+      "Q649": {
+        "type": "item",
+        "id": "Q649",
+        "labels": {
+          "ru": {
+            "language": "ru",
+            "value": "Москва"
+          }
+        },
+        "descriptions": {
+          "ru": {
+            "language": "ru",
+            "value": "столица и крупнейший город России, город федерального значения РФ"
+          }
+        }
+      }
+    },
+    "success": 1
+  }
+}

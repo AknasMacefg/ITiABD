@@ -1,0 +1,15 @@
+[
+  {
+    "path": "/ok",
+    "http_status": 200
+  },
+  {
+    "path": "/headers",
+    "http_status": 200,
+    "user_agent": "ITiABD-Lab4/1.0 (https://github.com/AknasMacefg/ITiABD)",
+    "accept": "application/json",
+    "student_group": "ID23-1",
+    "user_agent_matches": true,
+    "student_group_matches": true
+  }
+]
