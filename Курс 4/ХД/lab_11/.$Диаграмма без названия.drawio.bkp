@@ -1,0 +1,154 @@
+<mxfile host="Electron" pages="2">
+  <diagram name="C4 - Контекст (уровень 1)" id="mbeuKaWXkXebfI6SkFHu">
+    <mxGraphModel dx="1875" dy="1332" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1320" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p1_title" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontColor=#172B4D;fontSize=24;fontStyle=1;" value="C4 • Уровень 1 — Контекст системы" vertex="1">
+          <mxGeometry height="52" width="1580" x="50" y="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_subtitle" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontColor=#5E6C84;fontSize=12;" value="Образовательные ресурсы, пользовательские данные и прогресс студентов — с разграничением ответственности подразделений" vertex="1">
+          <mxGeometry height="30" width="1550" x="52" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="student" parent="1" style="shape=mxgraph.c4.person2;whiteSpace=wrap;html=1;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];fillColor=#08427b;fontColor=#ffffff;strokeColor=#073763;fontSize=12;" value="&lt;b&gt;Студент&lt;/b&gt;&lt;br&gt;[Person]&lt;br&gt;&lt;br&gt;Изучает учебные материалы, выполняет задания, просматривает расписание, оценки и личный прогресс" vertex="1">
+          <mxGeometry height="155" width="195" x="160" y="310" as="geometry" />
+        </mxCell>
+        <object label="&lt;b&gt;Преподаватель&lt;/b&gt;&lt;br&gt;[Person]&lt;br&gt;&lt;br&gt;Создаёт задания, проверяет работы и посещаемость" id="teacher">
+          <mxCell parent="1" style="shape=mxgraph.c4.person2;whiteSpace=wrap;html=1;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];fillColor=#08427b;fontColor=#ffffff;strokeColor=#073763;fontSize=12;" vertex="1">
+            <mxGeometry height="155" width="195" x="160" y="690" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="admin" parent="1" style="shape=mxgraph.c4.person2;whiteSpace=wrap;html=1;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];fillColor=#08427b;fontColor=#ffffff;strokeColor=#073763;fontSize=12;" value="&lt;b&gt;Администратор системы&lt;/b&gt;&lt;br&gt;[Person]&lt;br&gt;&lt;br&gt;Управляет учётными записями, ролями, правами доступа и настройками системы" vertex="1">
+          <mxGeometry height="155" width="205" x="1390" y="765" as="geometry" />
+        </mxCell>
+        <mxCell id="system" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1168bd;fontColor=#ffffff;strokeColor=#0b4884;fontSize=13;align=center;verticalAlign=middle;spacing=12;" value="&lt;b&gt;Система учёта образовательных ресурсов&lt;br&gt;и прогресса студентов&lt;/b&gt;&lt;br&gt;[Software System]&lt;br&gt;&lt;br&gt;Обеспечивает доступ к материалам и расписанию, учёт заданий и результатов обучения, хранение данных и формирование отчётности" vertex="1">
+          <mxGeometry height="310" width="520" x="610" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="legend1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#5E6C84;fontSize=11;" value="&lt;b&gt;Обозначения C4:&lt;/b&gt; Person — пользовательская роль; Software System — рассматриваемая система; стрелки — взаимодействия и потоки данных. Ответственность за расписание отнесена к деканату, за учебные материалы — к кафедре; преподаватель отвечает за задания и оценивание." vertex="1">
+          <mxGeometry height="55" width="1680" x="55" y="1240" as="geometry" />
+        </mxCell>
+        <object label="&lt;b&gt;Кафедра&lt;/b&gt;&lt;br&gt;[Person]&lt;br&gt;&lt;br&gt;Ответственен за учебные и методические материалы" id="department">
+          <mxCell parent="1" style="shape=mxgraph.c4.person2;whiteSpace=wrap;html=1;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];fillColor=#08427b;fontColor=#ffffff;strokeColor=#073763;fontSize=12;" vertex="1">
+            <mxGeometry height="165" width="205" x="1410" y="235" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;b&gt;Деканат&lt;/b&gt;&lt;br&gt;[Person]&lt;br&gt;&lt;br&gt;Формирует и актуализирует расписание занятий" id="dean_office">
+          <mxCell parent="1" style="shape=mxgraph.c4.person2;whiteSpace=wrap;html=1;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];fillColor=#08427b;fontColor=#ffffff;strokeColor=#073763;fontSize=12;" vertex="1">
+            <mxGeometry height="165" width="205" x="1410" y="527.5" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="r_student" edge="1" parent="1" source="student" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#707070;fontColor=#404040;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.27;" target="system" value="Получает материалы,&lt;div&gt;&amp;nbsp;расписание и оценки,&lt;div&gt;&amp;nbsp;отправляет выполненные задания&amp;nbsp;&lt;/div&gt;&lt;/div&gt;">
+          <mxGeometry relative="1" x="0.0681" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_teacher" edge="1" parent="1" source="teacher" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#707070;fontColor=#404040;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.72;" target="system" value="Отправляет задания,&lt;div&gt;&amp;nbsp;вносит оценки и посещаемость,&amp;nbsp;&lt;div&gt;получает сведения об учебных группах&lt;/div&gt;&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_department" edge="1" parent="1" source="department" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#707070;fontColor=#404040;fontSize=11;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=1;entryY=0.27;" target="system" value="Размещает и актуализирует учебные и методические материалы,&lt;div&gt;&amp;nbsp;ведёт каталог дисциплин&lt;/div&gt;">
+          <mxGeometry relative="1" x="0.0022" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_dean" edge="1" parent="1" source="dean_office" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#707070;fontColor=#404040;fontSize=11;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="system" value="Публикует расписание,&lt;div&gt;&amp;nbsp;запрашивает ведомости и отчёты&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_admin" edge="1" parent="1" source="admin" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#707070;fontColor=#404040;fontSize=11;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=1;entryY=0.76;" target="system" value="Управляет пользователями, ролями и настройками,&lt;div&gt;&amp;nbsp;получает системную отчётность&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="C4 - Контейнеры (уровень 2)" id="ctMDwUufQCPbLY0chcMH">
+    <mxGraphModel dx="3235" dy="2298" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1780" pageHeight="1300" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="student2" parent="1" style="shape=mxgraph.c4.person2;whiteSpace=wrap;html=1;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];fillColor=#08427b;fontColor=#ffffff;strokeColor=#073763;fontSize=12;" value="&lt;b&gt;Студент&lt;/b&gt;&lt;br&gt;[Person]&lt;br&gt;&lt;br&gt;Изучает материалы, видит расписание и оценки; отправляет задания" vertex="1">
+          <mxGeometry height="150" width="205" x="20" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="teacher2" parent="1" style="shape=mxgraph.c4.person2;whiteSpace=wrap;html=1;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];fillColor=#08427b;fontColor=#ffffff;strokeColor=#073763;fontSize=12;" value="&lt;b&gt;Преподаватель&lt;/b&gt;&lt;br&gt;[Person]&lt;br&gt;&lt;br&gt;Создаёт задания, проверяет работы, вносит оценки и посещаемость" vertex="1">
+          <mxGeometry height="150" width="205" x="20" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="admin2" parent="1" style="shape=mxgraph.c4.person2;whiteSpace=wrap;html=1;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];fillColor=#08427b;fontColor=#ffffff;strokeColor=#073763;fontSize=12;" value="&lt;b&gt;Администратор системы&lt;/b&gt;&lt;br&gt;[Person]&lt;br&gt;&lt;br&gt;Управляет учётными записями, ролями и правами доступа" vertex="1">
+          <mxGeometry height="150" width="205" x="20" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="boundary2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#1168bd;strokeWidth=2;dashed=1;verticalAlign=top;align=left;spacingLeft=18;spacingTop=10;fontStyle=1;fontSize=14;fontColor=#1168bd;container=1;collapsible=0;recursiveResize=0;" value="&lt;b&gt;Система учёта образовательных ресурсов и прогресса студентов&lt;/b&gt; [Software System]" vertex="1">
+          <mxGeometry height="1110" width="1450" x="820" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="web" parent="boundary2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#438dd5;fontColor=#ffffff;strokeColor=#3C7FC0;fontSize=12;align=center;verticalAlign=middle;spacing=10;" value="&lt;b&gt;Веб-интерфейс&lt;/b&gt;&lt;br&gt;[Container: Web Application]&lt;br&gt;&lt;br&gt;Личный кабинет студента, рабочее место преподавателя, интерфейсы кафедры и деканата, интерфейс администратора" vertex="1">
+          <mxGeometry height="220" width="330" x="40" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="api" parent="boundary2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#438dd5;fontColor=#ffffff;strokeColor=#3C7FC0;fontSize=12;align=center;verticalAlign=middle;spacing=10;" value="&lt;b&gt;Прикладной API&lt;/b&gt;&lt;br&gt;[Container: Application Service]&lt;br&gt;&lt;br&gt;Обрабатывает запросы и права доступа; поддерживает данные студентов, расписание деканата, каталог материалов кафедры, задания и результаты оценивания" vertex="1">
+          <mxGeometry height="235" width="390" x="445" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="files" parent="boundary2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#438dd5;fontColor=#ffffff;strokeColor=#3C7FC0;fontSize=12;align=center;verticalAlign=middle;spacing=10;" value="&lt;b&gt;Файловое хранилище&lt;/b&gt;&lt;br&gt;[Container: File Storage]&lt;br&gt;&lt;br&gt;Хранит учебные и методические материалы кафедры, а также вложения к выполненным заданиям" vertex="1">
+          <mxGeometry height="195" width="340" x="1050" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="reports" parent="boundary2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#438dd5;fontColor=#ffffff;strokeColor=#3C7FC0;fontSize=12;align=center;verticalAlign=middle;spacing=10;" value="&lt;b&gt;Сервис отчётности и аналитики&lt;/b&gt;&lt;br&gt;[Container: Reporting Service]&lt;br&gt;&lt;br&gt;Формирует отчёты об успеваемости и посещаемости, итоговые ведомости и аналитические сводки для уполномоченных сотрудников" vertex="1">
+          <mxGeometry height="215" width="340" x="990" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="db" parent="boundary2" style="shape=cylinder3;whiteSpace=wrap;html=1;fillColor=#438dd5;fontColor=#ffffff;strokeColor=#3C7FC0;fontSize=12;align=center;verticalAlign=middle;size=12;spacing=8;" value="&lt;b&gt;База данных&lt;/b&gt;&lt;br&gt;[Container: SQL Database]&lt;br&gt;&lt;br&gt;Данные студентов и учебных групп, расписание, каталог и метаданные материалов, задания, результаты, оценки и посещаемость" vertex="1">
+          <mxGeometry height="220" width="390" x="445" y="855" as="geometry" />
+        </mxCell>
+        <mxCell id="r_web_api" edge="1" parent="1" source="web" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#707070;fontColor=#404040;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.35;entryX=0;entryY=0.75;" target="api" value="HTTPS / REST / JSON&amp;nbsp;">
+          <mxGeometry relative="1" x="-0.0041" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_api_files" edge="1" parent="1" source="api" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#707070;fontColor=#404040;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.35;entryX=0;entryY=0.35;" target="files" value="Загрузка и чтение&lt;div&gt;&amp;nbsp;материалов кафедры;&amp;nbsp;&lt;div&gt;хранение вложений к работам&lt;/div&gt;&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_api_reports" edge="1" parent="1" source="api" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#707070;fontColor=#404040;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.75;entryX=0;entryY=0.3;" target="reports" value="Запросы отчётов и получение&lt;div&gt;&amp;nbsp;сформированных ведомостей и сводок&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_api_db" edge="1" parent="1" source="api" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#707070;fontColor=#404040;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="db" value="SQL&amp;nbsp;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_reports_db" edge="1" parent="1" source="reports" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#707070;fontColor=#404040;fontSize=11;labelBackgroundColor=#ffffff;exitX=0;exitY=0.7;entryX=1;entryY=0.55;" target="db" value="Чтение данных об успеваемости,&lt;div&gt;&amp;nbsp;посещаемости,&lt;/div&gt;&lt;div&gt;&amp;nbsp;группах и расписании для формирования отчётов&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="department2" parent="1" style="shape=mxgraph.c4.person2;whiteSpace=wrap;html=1;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];fillColor=#08427b;fontColor=#ffffff;strokeColor=#073763;fontSize=12;" value="&lt;b&gt;Кафедра&lt;/b&gt;&lt;br&gt;[Person]&lt;br&gt;&lt;br&gt;Публикует и обновляет учебные и методические материалы" vertex="1">
+          <mxGeometry height="150" width="205" x="20" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="dean_office2" parent="1" style="shape=mxgraph.c4.person2;whiteSpace=wrap;html=1;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];fillColor=#08427b;fontColor=#ffffff;strokeColor=#073763;fontSize=12;" value="&lt;b&gt;Деканат&lt;/b&gt;&lt;br&gt;[Person]&lt;br&gt;&lt;br&gt;Создаёт и обновляет расписание занятий" vertex="1">
+          <mxGeometry height="150" width="205" x="20" y="825" as="geometry" />
+        </mxCell>
+        <mxCell id="r_s_web" edge="1" parent="1" source="student2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#707070;fontColor=#404040;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;" target="web" value="Просматривает материалы, расписание и прогресс;&lt;div&gt;&amp;nbsp;отправляет выполненные задания&lt;/div&gt;">
+          <mxGeometry relative="1" x="0.0112" as="geometry">
+            <Array as="points">
+              <mxPoint x="660" y="205" />
+              <mxPoint x="660" y="640" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_t_web" edge="1" parent="1" source="teacher2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#707070;fontColor=#404040;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.34;" target="web" value="Создаёт задания;&lt;div&gt;&amp;nbsp;проверяет работы;&lt;/div&gt;&lt;div&gt;&amp;nbsp;вводит оценки и посещаемость&lt;/div&gt;">
+          <mxGeometry relative="1" x="0.0002" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_dept_web" edge="1" parent="1" source="department2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#707070;fontColor=#404040;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.62;" target="web" value="Загружает и актуализирует учебные&lt;div&gt;&amp;nbsp;и методические материалы;&lt;div&gt;&amp;nbsp;ведёт каталог&lt;/div&gt;&lt;/div&gt;">
+          <mxGeometry relative="1" x="-0.0006" as="geometry">
+            <Array as="points">
+              <mxPoint x="270" y="685" />
+              <mxPoint x="270" y="756.4" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_dean_web" edge="1" parent="1" source="dean_office2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#707070;fontColor=#404040;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.82;" target="web" value="Создаёт и обновляет расписание;&lt;div&gt;&amp;nbsp;просматривает отчёты и ведомости&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_a_web" edge="1" parent="1" source="admin2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#707070;fontColor=#404040;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="web" value="Управляет пользователями,&lt;div&gt;&amp;nbsp;ролями и настройками системы&lt;/div&gt;">
+          <mxGeometry relative="1" x="0.0529" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="712.5" y="1115" />
+              <mxPoint x="712.5" y="1030" />
+              <mxPoint x="942.5" y="1030" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
